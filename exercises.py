@@ -59,5 +59,19 @@ def weather_advice():
     print('Wear light clothing')
 
 weather_advice()
+
+#exercise-5
+def determine_season():
+ month = input('Enter the month(as 3 charecters): ').lower()
+ day= int(input('Enter the day(number): '))
+ if  month in ['jan','feb'] or month =='mar' and day in range(1,20) or month=='dec' and day in range(21,32):
+     print(str(day) + ' ' + month + ' is in the season Winter')
+ elif month in ['apr','may'] or month =='mar' and day in range(20,32) or month=='jun' and day in range(1,21):
+      print(str(day) + ' ' + month + ' is in the season Spring')
+ elif month in ['aug','sep'] or month =='jun' and day in range(21,22) or month=='sep' and day in range(1,22):
+      print(str(day) + ' ' + month + ' is in the season Summer')
+ elif month in ['oct','nov'] or month =='sep' and day in range(22,32) or month=='dec' and day in range(1,21):
+            print(str(day) + ' ' + month + ' is in the season Fall')
+determine_season()
          
     
